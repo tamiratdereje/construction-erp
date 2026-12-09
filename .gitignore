@@ -1,0 +1,15 @@
+# Local runtime and secrets
+.env
+.env.*
+!.env.example
+.local/
+frappe_docker/
+frappe-bench/
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+*.sql
+*.sql.gz
+*.pem
+*.key
